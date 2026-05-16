@@ -1,0 +1,11 @@
+time_window_hours: 72
+max_workers: 20
+max_results_per_platform: 300
+user_experience_years: 4
+
+scoring:
+  entry_penalty: 0.0
+  mid_penalty: 0.0
+  senior_penalty: 0.35
+  lead_penalty: 0.6
+  unknown_penalty: 0.05

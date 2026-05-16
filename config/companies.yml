@@ -1,0 +1,90 @@
+# User-controlled company list
+# Add/remove companies freely. Format: slug (matches the ATS URL path)
+# Only Lever, Greenhouse, Ashby are supported for direct ATS scan.
+
+greenhouse:
+  # S&P 500 / Large Tech
+  - slug: airbnb
+    name: Airbnb
+  - slug: stripe
+    name: Stripe
+  - slug: cloudflare
+    name: Cloudflare
+  - slug: datadog
+    name: Datadog
+  - slug: twilio
+    name: Twilio
+  - slug: pinterest
+    name: Pinterest
+  - slug: mongodb
+    name: MongoDB
+  - slug: okta
+    name: Okta
+  - slug: dropbox
+    name: Dropbox
+  - slug: lyft
+    name: Lyft
+  - slug: instacart
+    name: Instacart
+  - slug: figma
+    name: Figma
+  - slug: discord
+    name: Discord
+  - slug: roblox
+    name: Roblox
+  - slug: gitlab
+    name: GitLab
+  - slug: elastic
+    name: Elastic
+  - slug: pagerduty
+    name: PagerDuty
+  - slug: amplitude
+    name: Amplitude
+  - slug: squarespace
+    name: Squarespace
+  # Developer / Growth Tech
+  - slug: vercel
+    name: Vercel
+  - slug: webflow
+    name: Webflow
+  - slug: gusto
+    name: Gusto
+  - slug: lattice
+    name: Lattice
+  - slug: mixpanel
+    name: Mixpanel
+  - slug: intercom
+    name: Intercom
+  - slug: mattermost
+    name: Mattermost
+  - slug: asana
+    name: Asana
+  - slug: brex
+    name: Brex
+  - slug: calendly
+    name: Calendly
+  - slug: typeform
+    name: Typeform
+  - slug: twitch
+    name: Twitch
+  - slug: thoughtworks
+    name: Thoughtworks
+  - slug: consensys
+    name: ConsenSys
+
+ashby:
+  - slug: notion
+    name: Notion
+  - slug: replit
+    name: Replit
+
+lever:
+  # Lever adoption among S&P500/large tech is low.
+  # Add companies here as you discover them.
+  []
+
+# Companies NOT covered by ATS direct scan (use Aggregator mode):
+# Apple, Microsoft, Google, Amazon, Meta, Netflix — custom ATS
+# Nvidia, Salesforce, Adobe, Oracle, Cisco, IBM — Workday/custom
+# JPMorgan, Goldman Sachs, Visa, Mastercard — custom ATS
+# Walmart, Nike, Starbucks, Coca-Cola — Workday/custom
